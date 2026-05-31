@@ -1,1 +1,99 @@
-hmjhhgmhgmgjn
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ditt Artistnamn</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #121212;
+      color: #fff;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('din-bakgrundsbild.jpg');
+      background-size: cover;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    h1 { font-size: 3.5rem; margin: 0; }
+    h2 { color: #1db954; } /* Spotify-grön */
+    
+    nav {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    
+    .music-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    
+    .song-card {
+      background: #1f1f1f;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ditt Artistnamn</h1>
+    <p>Musiker • Låtskrivare</p>
+  </header>
+
+  <nav>
+    <a href="#musik">Musik</a>
+    <a href="#bilder">Bilder</a>
+    <a href="#om">Om mig</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+
+  <section id="musik">
+    <h2>Musik</h2>
+    <div class="music-grid">
+      <!-- Exempel på låtar - du kan lägga till fler -->
+      <div class="song-card">
+        <h3>Låtnamn 1</h3>
+        <audio controls style="width:100%;">
+          <source src="latar/lat1.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+      <!-- Kopiera och lägg till fler här -->
+    </div>
+  </section>
+
+  <section id="bilder">
+    <h2>Promobilder & Press</h2>
+    <!-- Lägg in dina bilder här -->
+    <img src="bilder/press1.jpg" width="300" alt="Pressbild">
+  </section>
+
+  <footer>
+    <p>© 2026 Ditt Artistnamn • Alla rättigheter förbehållna</p>
+  </footer>
+
+</body>
+</html>
